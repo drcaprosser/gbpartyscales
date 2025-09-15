@@ -16,3 +16,5 @@ Imports:
     rlang,
     scales,
     tools
+URL: https://github.com/drcaprosser/gbpartyscales
+BugReports: https://github.com/drcaprosser/gbpartyscales/issues
