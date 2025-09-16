@@ -16,10 +16,29 @@ usethis::use_package("rlang")
 usethis::use_package("scales")
 usethis::use_package("tools")     # for toTitleCase in label matching
 
-# Nice-to-have (optional)
-usethis::use_package("knitr", type = "Suggests")
-usethis::use_package("rmarkdown", type = "Suggests")
-
 # GitHub + CI
 usethis::use_github()                         # accept prompts
-usethis::use_github_action_check_standard()   # R CMD check on push/PR
+
+usethis::use_git_ignore(c("dev/", ".Rprofile", ".Renviron", "gbpartyscales.Rproj"))
+usethis::use_build_ignore(c("dev", "README.Rmd"))
+
+# Versioning
+# first time
+usethis::use_news_md()
+
+utils::packageVersion("gbpartyscales")
+
+# everyday after a release
+usethis::use_version("dev")
+
+# releasing
+devtools::document()
+devtools::test()
+devtools::check()
+usethis::use_badge("R-CMD-check", "https://github.com/drcaprosser/gbpartyscales/actions", "https://github.com/drcaprosser/gbpartyscales/actions")
+
+utils::packageVersion("gbpartyscales")
+usethis::use_version("minor")
+utils::packageVersion("gbpartyscales")
+
+usethis::use_github()

@@ -1,9 +1,9 @@
 Package: gbpartyscales
-Title: What the Package Does (One Line, Title Case)
+Title: ggplot scales and palettes for Great Britain Political Parties
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Chris", "Prosser", , "chris.prosser@rhul.ac.uk", role = c("aut", "cre"))
+Description: ggplot2 scales that map common British party-name synonyms to canonical colours, with standardised legend labels and ordering for GB political parties.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -14,7 +14,6 @@ Config/testthat/edition: 3
 Imports: 
     ggplot2,
     rlang,
-    scales,
     tools
 URL: https://github.com/drcaprosser/gbpartyscales
 BugReports: https://github.com/drcaprosser/gbpartyscales/issues

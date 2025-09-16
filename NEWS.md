@@ -1,3 +1,3 @@
-# gbpartyscales (development version)
+# gbpartyscales 0.1.0
 
-* Initial CRAN submission.
+- Initial release: colour/fill party scales, synonyms, orders, `party_factor()`.
